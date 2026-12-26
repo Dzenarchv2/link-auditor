@@ -1,0 +1,30 @@
+name: Audit Markdown Links
+
+on:
+  push:
+    paths:
+      - "**.md"
+      - "index.js"
+      - "package.json"
+      - ".github/workflows/audit.yml"
+  pull_request:
+    paths:
+      - "**.md"
+      - "index.js"
+      - "package.json"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run link auditor
+        run: node index.js .
