@@ -1,0 +1,28 @@
+{
+  "name": "link-auditor-cli",
+  "version": "2.0.0",
+  "description": "CLI tool ringan untuk mendeteksi broken link dan melacak redirect pada file Markdown, dengan dukungan konfigurasi, filter URL, pemeriksaan concurrent, dan output JSON untuk CI",
+  "main": "index.js",
+  "bin": {
+    "link-auditor": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "audit": "node index.js .",
+    "audit:json": "node index.js . --format json"
+  },
+  "keywords": [
+    "cli",
+    "markdown",
+    "link-checker",
+    "redirect",
+    "seo",
+    "broken-link",
+    "proxy",
+    "concurrent"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

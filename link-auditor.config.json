@@ -1,0 +1,15 @@
+{
+  "concurrency": 5,
+  "timeout": 8000,
+  "userAgent": "LinkAuditorCLI/2.0",
+  "format": "table",
+  "ignorePatterns": [
+    "localhost",
+    "127\\.0\\.0\\.1",
+    "example\\.com",
+    "staging\\.",
+    "dev\\."
+  ],
+  "allowPatterns": [],
+  "proxy": null
+}
