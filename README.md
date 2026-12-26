@@ -3,20 +3,20 @@
 [![Audit Markdown Links](https://github.com/Dzenarchv2/link-auditor/actions/workflows/audit.yml/badge.svg)](https://github.com/Dzenarchv2/link-auditor/actions/workflows/audit.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-CLI tool ringan berbasis **Node.js** (tanpa dependensi eksternal) untuk memindai file `.md`, mengecek status HTTP URL, melacak arah redirect, dengan dukungan konfigurasi, filter URL, pemeriksaan concurrent, dan output JSON untuk CI — sangat berguna untuk tim developer internasional.
+CLI tool ringan berbasis Node.js (tanpa dependensi eksternal) untuk memindai file `.md`, mengecek status HTTP URL, melacak arah redirect, dengan dukungan konfigurasi, filter URL, pemeriksaan concurrent, dan output JSON untuk CI — berguna untuk tim developer internasional.
 
 ## Fitur baru (v2.0)
 
-- ⚙️ **File konfigurasi** (`link-auditor.config.json`) — standarisasi untuk tim
-- 🚫 **Ignore/Allow patterns** — lewati domain internal, staging, atau localhost
-- ⚡ **Pemeriksaan concurrent** — konfigurasi jumlah request paralel untuk kecepatan
-- 📤 **Output JSON** (`--format json`) — mudah diintegrasikan ke CI/CD dan dashboard
-- 🌐 **Dukungan proxy** — via `HTTP_PROXY` / `HTTPS_PROXY` (ideal untuk developer di region dengan akses terbatas)
-- ⏱️ **Timeout dan User-Agent kustom** — via config atau CLI
+- File konfigurasi (`link-auditor.config.json`) — standarisasi untuk tim
+- Ignore/Allow patterns — lewati domain internal, staging, atau localhost
+- Pemeriksaan concurrent — konfigurasi jumlah request paralel untuk kecepatan
+- Output JSON (`--format json`) — mudah diintegrasikan ke CI/CD dan dashboard
+- Dukungan proxy — via `HTTP_PROXY` / `HTTPS_PROXY`
+- Timeout dan User-Agent kustom
 
 ## Persyaratan
 
-- [Node.js](https://nodejs.org/) versi 18 atau lebih baru
+- Node.js versi 18 atau lebih baru
 
 ## Instalasi & Penggunaan Lokal
 
@@ -39,7 +39,7 @@ node index.js ./docs
 node index.js . --format json
 
 # Lewati URL yang cocok pola (misal staging/internal)
-node index.js . --ignore "staging" --ignore "internal\\.corp"
+node index.js . --ignore "staging" --ignore "internal\.corp"
 
 # Gunakan config file kustom
 node index.js . --config link-auditor.config.json
